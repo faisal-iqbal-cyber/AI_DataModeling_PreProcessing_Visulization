@@ -1,0 +1,5 @@
+"Hello123!"
+"MyPassword2025"
+"Welcome to AI World."
+"Secret_Code-007"
+"Encryption@OpenAI"
